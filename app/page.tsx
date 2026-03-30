@@ -10,7 +10,7 @@ export default function LandingPageULP() {
     },
     {
       title: "Salud, Seguridad y Medio Ambiente",
-      text: "Estudiantes orientados a la prevención de riesgos, mejora de condiciones laborales y gestión ambiental en organizaciones públicas y privadas.",
+      text: "Estudiantes orientados a la prevención de riesgos, mejora de condiciones laborales y gestión de residuos peligrosos.",
       image:
         "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=1200&q=80",
     },
@@ -37,7 +37,7 @@ export default function LandingPageULP() {
 
   const modalities = [
     {
-      title: "Pasantías Educativas",
+      title: "Pasantías Educativas Ley 26427",
       desc: "Instancias formativas remuneradas orientadas a la inserción laboral progresiva.",
       detail: "Duración de 2 a 12 meses, con posibilidad de renovación.",
     },
@@ -74,20 +74,7 @@ export default function LandingPageULP() {
               Conectá tu organización con estudiantes universitarios preparados para sumar valor,
               innovación y compromiso a tus proyectos.
             </p>
-            <div className="mt-8 flex flex-wrap gap-4">
-              <a
-                href="#contacto"
-                className="rounded-2xl bg-orange-500 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-orange-500/30 transition hover:scale-[1.02]"
-              >
-                Quiero incorporar talento ULP
-              </a>
-              <a
-                href="#modalidades"
-                className="rounded-2xl border border-white/30 bg-white/10 px-6 py-3 text-sm font-semibold text-white backdrop-blur transition hover:bg-white/20"
-              >
-                Ver modalidades
-              </a>
-            </div>
+           
           </div>
 
           <div className="lg:justify-self-end">
@@ -220,13 +207,14 @@ export default function LandingPageULP() {
             Generá nuevas oportunidades, fortalecé tus proyectos y vinculá tu organización con
             estudiantes que se están formando para transformar el presente y el futuro del trabajo.
           </p>
-          <div className="mt-8 flex flex-wrap justify-center gap-4">
-            <button className="rounded-2xl bg-white px-6 py-3 text-sm font-semibold text-orange-600 shadow-lg transition hover:scale-[1.02]">
-              Iniciar convenio
-            </button>
-            <button className="rounded-2xl border border-white/40 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10">
-              Solicitar información
-            </button>
+          <div className="mt-8 flex flex-col items-center gap-4">
+              <button className="rounded-2xl bg-white px-6 py-3 text-sm font-semibold text-orange-600 shadow-lg transition hover:scale-[1.02]">
+                Solicitar información
+              </button>
+
+              <p className="text-lg leading-8 text-orange-50 text-center">
+              Mesa de entrada: xxxxxxxxxxxxxxxxxxx@ulp.edu.ar
+              </p>
           </div>
         </div>
       </section>
